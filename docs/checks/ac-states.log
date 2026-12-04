@@ -14,6 +14,6 @@ AC2 | installments that exist after the split | 4 | 4 | docs/checks/ac2-split.lo
 AC3 | merged installment present in contract history | true | true | docs/checks/ac3-merged.log
 AC3 | installments spanned by the contract history | 2 | 2 | docs/checks/ac3-merged.log
 AC3 | history rows still readable for the merged row | 3 | 3 | docs/checks/ac3-merged.log
-AC3 | merged_into_id recorded | e69cf722-518e-451c-b35f-f192b9fbaee5 | e69cf722-518e-451c-b35f-f192b9fbaee5 | docs/checks/ac3-merged.log
+AC3 | merged_into_id recorded | 64830ffa-69e3-46f8-9ed6-02bea26a01d2 | 64830ffa-69e3-46f8-9ed6-02bea26a01d2 | docs/checks/ac3-merged.log
 AC3 | rows ordered newest first | true | true | docs/checks/ac3-merged.log
 AC3 | single-plan history of a merged row | 200 | 200 | docs/checks/ac3-merged.log

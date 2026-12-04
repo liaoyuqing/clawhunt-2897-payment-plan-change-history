@@ -24,11 +24,14 @@ pip install -r requirements.txt
 # 数据库连接（示例值，实际值由部署环境给出）
 export CRM_DATABASE_URL='postgresql+psycopg://<user>:<password>@<host>:<port>/<db>'
 
+# 独占库时直接跑；共享库（public 里已有别的项目 alembic_version）时加 CRM_DB_SCHEMA
+# 让本模块的迁移历史落在自己的 schema 里，避免解析到别人的 revision
+export CRM_DB_SCHEMA=crm_payment          # 可选，默认 public
 python -m alembic upgrade head
 uvicorn app.main:app --reload
 ```
 
-可选环境变量：`CRM_OBJECT_TYPE`（默认 `crm_payment_plan`）、`CRM_HISTORY_DEFAULT_LIMIT`（50）、`CRM_HISTORY_MAX_LIMIT`（200）、`CRM_DB_ECHO`。
+可选环境变量：`CRM_DB_SCHEMA`（迁移落在哪个 schema，留空即 public）、`CRM_OBJECT_TYPE`（默认 `crm_payment_plan`）、`CRM_HISTORY_DEFAULT_LIMIT`（50）、`CRM_HISTORY_MAX_LIMIT`（200）、`CRM_DB_ECHO`。
 
 ## 2. 数据模型
 
