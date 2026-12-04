@@ -1,0 +1,79 @@
+{
+  "checks": [
+    {
+      "check": "tracked-fields registered",
+      "ok": true,
+      "detail": "10 fields in declared order"
+    },
+    {
+      "check": "tracked fields exist as columns",
+      "ok": true,
+      "detail": "missing=[]"
+    },
+    {
+      "check": "record_change signature matches the shared ticket",
+      "ok": true,
+      "detail": "session,object_type,object_id,action,before,after,actor,reason,operation_id"
+    },
+    {
+      "check": "change log carries operation_id",
+      "ok": true,
+      "detail": "model + migration"
+    },
+    {
+      "check": "money columns are integers",
+      "ok": true,
+      "detail": "amount_due_fen is BigInteger in the migration"
+    },
+    {
+      "check": "every operation writes its required reason",
+      "ok": true,
+      "detail": "missing=[]"
+    },
+    {
+      "check": "contract history does not filter soft-deleted installments",
+      "ok": true,
+      "detail": "no deleted_at predicate in contract_history"
+    },
+    {
+      "check": "cursor pagination is time ordered",
+      "ok": true,
+      "detail": "seq desc"
+    },
+    {
+      "check": "limit default 50 / max 200 configured",
+      "ok": true,
+      "detail": "50 / 200"
+    },
+    {
+      "check": "both history routes exist with the read permission code",
+      "ok": true,
+      "detail": "contract + plan routes"
+    },
+    {
+      "check": "permission code is crm.payment.read",
+      "ok": true,
+      "detail": "crm.payment.read"
+    },
+    {
+      "check": "operation_id is minted once per split/merge",
+      "ok": true,
+      "detail": "occurrences=2"
+    },
+    {
+      "check": "reverse: dropping a tracked field is detected",
+      "ok": true,
+      "detail": "mutated list=['installment_no']"
+    },
+    {
+      "check": "reverse: a wrong receipt reason is detected",
+      "ok": true,
+      "detail": "receipt reason string gone"
+    },
+    {
+      "check": "reverse: a dropped operation_id parameter is detected",
+      "ok": true,
+      "detail": "signature mismatch visible"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "plan_id": "27f7eeda-8b93-4860-8eb6-997680a92249",
+  "items": [
+    {
+      "id": "84c15cef-1b6a-4bb2-8d94-7281002afb57",
+      "seq": 3,
+      "object_type": "crm_payment_plan",
+      "object_id": "27f7eeda-8b93-4860-8eb6-997680a92249",
+      "contract_id": "d5e6a285-ffae-43f0-846a-88401970ffdc",
+      "installment_no": 1,
+      "action": "event",
+      "reason": "receipt",
+      "operation_id": null,
+      "actor": {
+        "actor_id": "u-3001",
+        "actor_name": "controller"
+      },
+      "changes": {
+        "amount_received_fen": {
+          "old": 500000,
+          "new": 800000
+        },
+        "receipt_id": {
+          "old": null,
+          "new": "fa38b542-3236-4f1d-a2ad-8a14fdb8bd1c"
+        },
+        "receipt_no": {
+          "old": null,
+          "new": "RC-2026-0002"
+        },
+        "receipt_channel": {
+          "old": null,
+          "new": "bank_transfer"
+        },
+        "receipt_amount_fen": {
+          "old": null,
+          "new": 300000
+        },
+        "receipt_received_on": {
+          "old": null,
+          "new": "2026-02-10"
+        }
+      },
+      "before": {
+        "remark": null,
+        "status": "partial",
+        "due_date": "2026-03-31",
+        "invoice_no": null,
+        "invoice_date": null,
+        "amount_due_fen": 1200000,
+        "installment_no": 1,
+        "invoice_status": "none",
+        "merged_into_id": null,
+        "amount_received_fen": 500000
+      },
+      "after": {
+        "remark": null,
+        "status": "partial",
+        "due_date": "2026-03-31",
+        "invoice_no": null,
+        "receipt_id": "fa38b542-3236-4f1d-a2ad-8a14fdb8bd1c",
+        "receipt_no": "RC-2026-0002",
+        "invoice_date": null,
+        "amount_due_fen": 1200000,
+        "installment_no": 1,
+        "invoice_status": "none",
+        "merged_into_id": null,
+        "receipt_channel": "bank_transfer",
+        "receipt_amount_fen": 300000,
+        "amount_received_fen": 800000,
+        "receipt_received_on": "2026-02-10"
+      },
+      "created_at": "2026-12-04T23:48:21.563640+08:00"
+    },
+    {
+      "id": "4aa76e5e-15c0-4d9b-895e-244277cd59b8",
+      "seq": 2,
+      "object_type": "crm_payment_plan",
+      "object_id": "27f7eeda-8b93-4860-8eb6-997680a92249",
+      "contract_id": "d5e6a285-ffae-43f0-846a-88401970ffdc",
+      "installment_no": 1,
+      "action": "event",
+      "reason": "receipt",
+      "operation_id": null,
+      "actor": {
+        "actor_id": "u-3001",
+        "actor_name": "controller"
+      },
+      "changes": {
+        "status": {
+          "old": "pending",
+          "new": "partial"
+        },
+        "amount_received_fen": {
+          "old": 0,
+          "new": 500000
+        },
+        "receipt_id": {
+          "old": null,
+          "new": "493b7d22-f252-4b3a-a00d-c9e18a2aadbc"
+        },
+        "receipt_no": {
+          "old": null,
+          "new": "RC-2026-0001"
+        },
+        "receipt_channel": {
+          "old": null,
+          "new": "bank_transfer"
+        },
+        "receipt_amount_fen": {
+          "old": null,
+          "new": 500000
+        },
+        "receipt_received_on": {
+          "old": null,
+          "new": "2026-01-15"
+        }
+      },
+      "before": {
+        "remark": null,
+        "status": "pending",
+        "due_date": "2026-03-31",
+        "invoice_no": null,
+        "invoice_date": null,
+        "amount_due_fen": 1200000,
+        "installment_no": 1,
+        "invoice_status": "none",
+        "merged_into_id": null,
+        "amount_received_fen": 0
+      },
+      "after": {
+        "remark": null,
+        "status": "partial",
+        "due_date": "2026-03-31",
+        "invoice_no": null,
+        "receipt_id": "493b7d22-f252-4b3a-a00d-c9e18a2aadbc",
+        "receipt_no": "RC-2026-0001",
+        "invoice_date": null,
+        "amount_due_fen": 1200000,
+        "installment_no": 1,
+        "invoice_status": "none",
+        "merged_into_id": null,
+        "receipt_channel": "bank_transfer",
+        "receipt_amount_fen": 500000,
+        "amount_received_fen": 500000,
+        "receipt_received_on": "2026-01-15"
+      },
+      "created_at": "2026-12-04T23:48:20.665762+08:00"
+    }
+  ]
+}

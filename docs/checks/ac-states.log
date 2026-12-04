@@ -1,0 +1,19 @@
+# AC | state item | expected | actual | evidence
+AC1 | receipt history rows | 2 | 2 | docs/checks/ac1-receipts.log
+AC1 | actions | event,event | event,event | docs/checks/ac1-receipts.log
+AC1 | amount_received_fen old->new, newest first | 500000->800000,0->500000 | 500000->800000,0->500000 | docs/checks/ac1-receipts.log
+AC1 | receipt amounts carried by the rows | 500000,300000 | 500000,300000 | docs/checks/ac1-receipts.log
+AC1 | distinct receipt_id values | 2 | 2 | docs/checks/ac1-receipts.log
+AC2 | rows written by the split | 3 | 3 | docs/checks/ac2-split.log
+AC2 | distinct operation_id on those rows | 1 | 1 | docs/checks/ac2-split.log
+AC2 | installments touched | 3 | 3 | docs/checks/ac2-split.log
+AC2 | actions on those rows, oldest first | event,create,event | event,create,event | docs/checks/ac2-split.log
+AC2 | reasons on those rows | split,split,split | split,split,split | docs/checks/ac2-split.log
+AC2 | renumbered installment old->new | 3->4 | 3->4 | docs/checks/ac2-split.log
+AC2 | installments that exist after the split | 4 | 4 | docs/checks/ac2-split.log
+AC3 | merged installment present in contract history | true | true | docs/checks/ac3-merged.log
+AC3 | installments spanned by the contract history | 2 | 2 | docs/checks/ac3-merged.log
+AC3 | history rows still readable for the merged row | 3 | 3 | docs/checks/ac3-merged.log
+AC3 | merged_into_id recorded | e69cf722-518e-451c-b35f-f192b9fbaee5 | e69cf722-518e-451c-b35f-f192b9fbaee5 | docs/checks/ac3-merged.log
+AC3 | rows ordered newest first | true | true | docs/checks/ac3-merged.log
+AC3 | single-plan history of a merged row | 200 | 200 | docs/checks/ac3-merged.log
