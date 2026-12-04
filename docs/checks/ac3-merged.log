@@ -1,15 +1,15 @@
 {
   "items": [
     {
-      "id": "916f4075-5086-45e7-b645-e661f9a4f14f",
+      "id": "c8ab2df6-070f-4108-9307-e8386de85be5",
       "seq": 14,
       "object_type": "crm_payment_plan",
-      "object_id": "4c87f507-e184-440c-aa9f-d847d55f7a8c",
-      "contract_id": "75f33d11-689f-4ba0-956d-2089495df8c7",
+      "object_id": "d36651cf-d5f4-463c-9049-db3e3b3e429e",
+      "contract_id": "ff89e6a3-34c7-401d-a35d-2771c229175c",
       "installment_no": 2,
       "action": "event",
       "reason": "merge",
-      "operation_id": "2bd9a281-a31d-4ce4-b6fa-34e6883563eb",
+      "operation_id": "43c745e2-2cc7-4bb2-840c-9bb41984b109",
       "actor": {
         "actor_id": "u-3001",
         "actor_name": "controller"
@@ -21,7 +21,7 @@
         },
         "merged_into_id": {
           "old": null,
-          "new": "64830ffa-69e3-46f8-9ed6-02bea26a01d2"
+          "new": "e8c93db5-603b-4d9c-977a-84287c1abc55"
         },
         "merge_operation": {
           "old": null,
@@ -49,22 +49,22 @@
         "amount_due_fen": 200000,
         "installment_no": 2,
         "invoice_status": "none",
-        "merged_into_id": "64830ffa-69e3-46f8-9ed6-02bea26a01d2",
+        "merged_into_id": "e8c93db5-603b-4d9c-977a-84287c1abc55",
         "merge_operation": "merge",
         "amount_received_fen": 50000
       },
-      "created_at": "2026-12-05T00:52:29.219393+08:00"
+      "created_at": "2026-12-05T01:51:03.591021+08:00"
     },
     {
-      "id": "b7040c22-d42c-4706-9630-6543d96906b4",
+      "id": "3cd025aa-e7f6-4cc8-bc11-8eb329fc6c9e",
       "seq": 13,
       "object_type": "crm_payment_plan",
-      "object_id": "64830ffa-69e3-46f8-9ed6-02bea26a01d2",
-      "contract_id": "75f33d11-689f-4ba0-956d-2089495df8c7",
+      "object_id": "e8c93db5-603b-4d9c-977a-84287c1abc55",
+      "contract_id": "ff89e6a3-34c7-401d-a35d-2771c229175c",
       "installment_no": 1,
       "action": "event",
       "reason": "merge",
-      "operation_id": "2bd9a281-a31d-4ce4-b6fa-34e6883563eb",
+      "operation_id": "43c745e2-2cc7-4bb2-840c-9bb41984b109",
       "actor": {
         "actor_id": "u-3001",
         "actor_name": "controller"
@@ -88,7 +88,7 @@
         },
         "merged_from_id": {
           "old": null,
-          "new": "4c87f507-e184-440c-aa9f-d847d55f7a8c"
+          "new": "d36651cf-d5f4-463c-9049-db3e3b3e429e"
         },
         "merge_operation": {
           "old": null,
@@ -116,19 +116,19 @@
         "amount_due_fen": 1000000,
         "installment_no": 1,
         "invoice_status": "none",
-        "merged_from_id": "4c87f507-e184-440c-aa9f-d847d55f7a8c",
+        "merged_from_id": "d36651cf-d5f4-463c-9049-db3e3b3e429e",
         "merged_into_id": null,
         "merge_operation": "merge",
         "amount_received_fen": 50000
       },
-      "created_at": "2026-12-05T00:52:29.132386+08:00"
+      "created_at": "2026-12-05T01:51:03.504764+08:00"
     },
     {
-      "id": "361f70ac-92e6-44e5-806d-3d61e81f3c82",
+      "id": "b904b7d7-a779-43ac-8875-cdce85d02c83",
       "seq": 12,
       "object_type": "crm_payment_plan",
-      "object_id": "4c87f507-e184-440c-aa9f-d847d55f7a8c",
-      "contract_id": "75f33d11-689f-4ba0-956d-2089495df8c7",
+      "object_id": "d36651cf-d5f4-463c-9049-db3e3b3e429e",
+      "contract_id": "ff89e6a3-34c7-401d-a35d-2771c229175c",
       "installment_no": 2,
       "action": "event",
       "reason": "receipt",
@@ -148,7 +148,7 @@
         },
         "receipt_id": {
           "old": null,
-          "new": "65b4bfb3-0cc4-421e-8d45-bfa2ca60691b"
+          "new": "08f60f08-f70b-42f5-b7f2-623f211af586"
         },
         "receipt_no": {
           "old": null,
@@ -184,7 +184,7 @@
         "status": "partial",
         "due_date": "2026-05-31",
         "invoice_no": null,
-        "receipt_id": "65b4bfb3-0cc4-421e-8d45-bfa2ca60691b",
+        "receipt_id": "08f60f08-f70b-42f5-b7f2-623f211af586",
         "receipt_no": "RC-3-1",
         "invoice_date": null,
         "amount_due_fen": 200000,
@@ -196,14 +196,14 @@
         "amount_received_fen": 50000,
         "receipt_received_on": "2026-01-10"
       },
-      "created_at": "2026-12-05T00:52:28.176722+08:00"
+      "created_at": "2026-12-05T01:51:02.657694+08:00"
     },
     {
-      "id": "d92805d9-cccd-4f47-bab7-0eeb3ee94662",
+      "id": "eb630d9b-78e8-40ee-9163-326e0e7c5d94",
       "seq": 11,
       "object_type": "crm_payment_plan",
-      "object_id": "4c87f507-e184-440c-aa9f-d847d55f7a8c",
-      "contract_id": "75f33d11-689f-4ba0-956d-2089495df8c7",
+      "object_id": "d36651cf-d5f4-463c-9049-db3e3b3e429e",
+      "contract_id": "ff89e6a3-34c7-401d-a35d-2771c229175c",
       "installment_no": 2,
       "action": "create",
       "reason": null,
@@ -251,14 +251,14 @@
         "merged_into_id": null,
         "amount_received_fen": 0
       },
-      "created_at": "2026-12-05T00:52:27.189718+08:00"
+      "created_at": "2026-12-05T01:51:01.900095+08:00"
     },
     {
-      "id": "21b45ea4-3104-4530-bb21-0fb4625c1faa",
+      "id": "cac7f181-ad22-449f-ab5c-1f83aab26950",
       "seq": 10,
       "object_type": "crm_payment_plan",
-      "object_id": "64830ffa-69e3-46f8-9ed6-02bea26a01d2",
-      "contract_id": "75f33d11-689f-4ba0-956d-2089495df8c7",
+      "object_id": "e8c93db5-603b-4d9c-977a-84287c1abc55",
+      "contract_id": "ff89e6a3-34c7-401d-a35d-2771c229175c",
       "installment_no": 1,
       "action": "create",
       "reason": null,
@@ -306,7 +306,7 @@
         "merged_into_id": null,
         "amount_received_fen": 0
       },
-      "created_at": "2026-12-05T00:52:26.601604+08:00"
+      "created_at": "2026-12-05T01:51:01.486978+08:00"
     }
   ],
   "installment_count": 2

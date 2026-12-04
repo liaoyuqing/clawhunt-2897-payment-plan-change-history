@@ -1,12 +1,12 @@
 {
-  "plan_id": "247324fd-827b-4635-91fd-4be7a47b1adb",
+  "plan_id": "9fd85164-6a3a-4462-8332-7cf019e8a9f8",
   "items": [
     {
-      "id": "1f292f6c-8f07-41ec-ab3a-b7f04a0bd862",
+      "id": "ef2d8491-8660-457b-8b20-cdda2477ed23",
       "seq": 3,
       "object_type": "crm_payment_plan",
-      "object_id": "247324fd-827b-4635-91fd-4be7a47b1adb",
-      "contract_id": "e7d0e1a5-dbed-45f4-a0dd-a810f67dfe22",
+      "object_id": "9fd85164-6a3a-4462-8332-7cf019e8a9f8",
+      "contract_id": "7c5994f4-5a94-406f-a257-36af6fba41f7",
       "installment_no": 1,
       "action": "event",
       "reason": "receipt",
@@ -22,7 +22,7 @@
         },
         "receipt_id": {
           "old": null,
-          "new": "f99d9735-f90a-4f63-b24e-ecfd9c786123"
+          "new": "12537ef0-af9a-4f08-aefc-a8853b0c361a"
         },
         "receipt_no": {
           "old": null,
@@ -58,7 +58,7 @@
         "status": "partial",
         "due_date": "2026-03-31",
         "invoice_no": null,
-        "receipt_id": "f99d9735-f90a-4f63-b24e-ecfd9c786123",
+        "receipt_id": "12537ef0-af9a-4f08-aefc-a8853b0c361a",
         "receipt_no": "RC-2026-0002",
         "invoice_date": null,
         "amount_due_fen": 1200000,
@@ -70,14 +70,14 @@
         "amount_received_fen": 800000,
         "receipt_received_on": "2026-02-10"
       },
-      "created_at": "2026-12-05T00:52:20.440387+08:00"
+      "created_at": "2026-12-05T01:50:57.108199+08:00"
     },
     {
-      "id": "32332005-24f6-4fc2-8ed7-f7871c018d82",
+      "id": "ff0c680a-10b3-4811-aab6-4d263ee45e13",
       "seq": 2,
       "object_type": "crm_payment_plan",
-      "object_id": "247324fd-827b-4635-91fd-4be7a47b1adb",
-      "contract_id": "e7d0e1a5-dbed-45f4-a0dd-a810f67dfe22",
+      "object_id": "9fd85164-6a3a-4462-8332-7cf019e8a9f8",
+      "contract_id": "7c5994f4-5a94-406f-a257-36af6fba41f7",
       "installment_no": 1,
       "action": "event",
       "reason": "receipt",
@@ -97,7 +97,7 @@
         },
         "receipt_id": {
           "old": null,
-          "new": "6c4ef6f8-683e-4712-b6da-b9c25b3c6e96"
+          "new": "9ee1190a-be98-4737-a549-fa0ee9714026"
         },
         "receipt_no": {
           "old": null,
@@ -133,7 +133,7 @@
         "status": "partial",
         "due_date": "2026-03-31",
         "invoice_no": null,
-        "receipt_id": "6c4ef6f8-683e-4712-b6da-b9c25b3c6e96",
+        "receipt_id": "9ee1190a-be98-4737-a549-fa0ee9714026",
         "receipt_no": "RC-2026-0001",
         "invoice_date": null,
         "amount_due_fen": 1200000,
@@ -145,7 +145,7 @@
         "amount_received_fen": 500000,
         "receipt_received_on": "2026-01-15"
       },
-      "created_at": "2026-12-05T00:52:19.469918+08:00"
+      "created_at": "2026-12-05T01:50:56.408005+08:00"
     }
   ]
 }
